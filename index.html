@@ -311,6 +311,26 @@
       letter-spacing: 0.04em;
       font-weight: 600;
     }
+
+    /* attached image under Overpriced's message */
+    .message-attachment {
+      margin-top: 6px;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: #2b2d31;
+      border: 1px solid #1f2023;
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    .message-attachment img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      max-height: 280px;
+      border-radius: 8px;
+      object-fit: contain;
+    }
   </style>
 </head>
 <body>
@@ -400,7 +420,7 @@
         </div>
       </div>
 
-      <!-- Overpriced 1:42 PM -->
+      <!-- Overpriced 1:42 PM with attached image -->
       <div class="message">
         <div class="avatar overpriced">O</div>
         <div class="message-content">
@@ -410,6 +430,9 @@
           </div>
           <div class="message-text">
             This is who we are talking bout btw
+          </div>
+          <div class="message-attachment">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCACWAIgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigD//Z" alt="Golden character image">
           </div>
         </div>
       </div>
@@ -473,7 +496,7 @@
         </div>
       </div>
 
-      <!-- tony montana. 1:43 PM (first part) -->
+      <!-- tony montana. 1:43 PM -->
       <div class="message">
         <div class="avatar tony">T</div>
         <div class="message-content">
@@ -516,7 +539,7 @@
         </div>
       </div>
 
-      <!-- Support team ticket controls block (static) -->
+      <!-- Support team ticket controls block -->
       <div class="ticket-closed-block">
         <div class="ticket-closed-line">
           <span style="color: #ed4245;">●</span> Ticket closed
@@ -571,7 +594,7 @@
         </div>
       </div>
 
-      <!-- tony montana. 1:43 PM (second part) -->
+      <!-- tony montana. 1:43 PM -->
       <div class="message">
         <div class="avatar tony">T</div>
         <div class="message-content">
@@ -600,10 +623,10 @@
         </div>
       </div>
 
-      <!-- subtle line to end (like discord) -->
+      <!-- subtle line to end -->
       <div class="divider"></div>
 
-      <!-- close button hint (Ticket Tool style, static) -->
+      <!-- close button hint -->
       <div class="ticket-footer" style="padding: 0 16px 12px 16px;">
         <div class="close-button-sim">
           <span>✕</span> Close
